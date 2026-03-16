@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ActivityDetectorApp</string>
+    <string name="app_title">Activity Detector</string>
+    <string name="btn_select_photo">Select Photo from Gallery</string>
+    <string name="label_detected_activity">Detected Activity</string>
+    <string name="cd_selected_image">Selected image preview</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

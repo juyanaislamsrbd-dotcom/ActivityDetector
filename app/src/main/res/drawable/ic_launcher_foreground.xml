@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Camera icon foreground for the adaptive launcher icon.
+  Drawn on a 108×108dp canvas (safe zone is the inner 72dp circle).
+  All paths are white so they appear over the indigo background.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Camera body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+          M72,42 H67.5 L63,36 H45 L40.5,42 H36
+          C33.8,42 32,43.8 32,46 V70
+          C32,72.2 33.8,74 36,74 H72
+          C74.2,74 76,72.2 76,70 V46
+          C76,43.8 74.2,42 72,42 Z" />
+
+    <!-- Lens ring (knock-out circle using an even-odd rule workaround via two paths) -->
+    <!-- Outer lens circle — filled white (this will overlap the body) -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="
+          M54,58
+          m-12,0
+          a12,12 0 1,0 24,0
+          a12,12 0 1,0 -24,0" />
+
+    <!-- Inner lens circle — white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+          M54,58
+          m-8,0
+          a8,8 0 1,0 16,0
+          a8,8 0 1,0 -16,0" />
+
+    <!-- Viewfinder dot (top-right corner of body) -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="
+          M66,48
+          m-3,0
+          a3,3 0 1,0 6,0
+          a3,3 0 1,0 -6,0" />
+
+</vector>
